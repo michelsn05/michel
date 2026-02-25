@@ -1,0 +1,48 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 15px;
+    background-color: aquamarine;
+}
+.images{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.images  img {
+    width: 100px;
+    height: 100px;
+    border: 1px ;
+
+}
+.blanks{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 20px;
+    background-color: black;
+}
+.blank {
+    width: 30px;
+    height: 40px;
+    border-bottom: 2px;
+    font-size: 24px;
+    text-align: center;
+
+}
+.letters{
+    display: flex;
+    justify-content: center;
+    gap: 10 px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.letters button {
+    padding: 10px;
+    font-size: 18px;
+
+}
+.supprimer{
+    margin-top: 10px;
+}
